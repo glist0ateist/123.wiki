@@ -1,1 +1,1 @@
-![](https://github.com/glist0ateist/123/commit/b320c8ea1645f5f32b5367804bc1521d43e674e7)
+![](https://github.com/glist0ateist/123/blob/master/%D0%94%D0%B8%D0%B0%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0_%D0%92%D0%98_%D0%9C%D0%B0%D0%B3%D0%B0%D0%B7%D0%B8%D0%BD%D0%B0_%D0%B4%D1%83%D1%85%D0%BE%D0%B2__%D0%9A%D0%BE%D1%88%D0%B0%D1%87%D0%B8%D0%B9_%D1%81%D0%BE%D0%BD_.drawio.png?raw=true)
